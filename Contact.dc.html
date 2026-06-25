@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="hover.css" />
+  <style>
+    *{box-sizing:border-box;}
+    html{scroll-behavior:smooth;}
+    body{margin:0;background:#0A2240;color:#F5F3EE;font-family:Inter,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden;}
+    ::selection{background:#2E6FB8;color:#FFFFFF;}
+    input::placeholder,textarea::placeholder{color:#9AA7B8;}
+  </style>
+  <script src="site.js"></script>
+</helmet>
+
+<div style="background:#0A2240;overflow:hidden;">
+  <dc-import name="SiteNav" active="contact" hint-size="100%,88px"></dc-import>
+
+  <section style="position:relative;min-height:70vh;display:flex;align-items:flex-end;padding:150px clamp(20px,5vw,72px) clamp(60px,8vw,100px);">
+    <div style="position:absolute;inset:0;overflow:hidden;z-index:0;">
+      <img data-parallax="0.13" src="assets/img/project-silo-square-night.png" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.16);" />
+      <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,26,49,.72) 0%,rgba(10,34,64,.5) 45%,rgba(8,26,49,.96) 100%);"></div>
+    </div>
+    <div style="position:relative;z-index:2;max-width:1180px;margin:0 auto;width:100%;">
+      <div style="display:flex;align-items:center;gap:14px;margin-bottom:26px;" data-reveal="20">
+        
+        <span style="font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#2E6FB8;font-weight:500;">Partner With Us</span>
+      </div>
+      <h1 data-reveal-lines style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:clamp(40px,5vw,68px);line-height:1.05;letter-spacing:-0.02em;margin:0;color:#F5F3EE;">
+        <span style="display:block;overflow:hidden;padding-bottom:.04em;"><span data-line style="display:block;">Your journey</span></span>
+        <span style="display:block;overflow:hidden;padding-bottom:.04em;"><span data-line style="display:block;"><em style="font-style:normal;color:#7FA6D6;">starts here.</em></span></span>
+      </h1>
+    </div>
+  </section>
+
+  <!-- CONTACT BODY (paper) -->
+  <section style="background:#F7F9FC;color:#0A2240;padding:clamp(80px,11vw,150px) clamp(20px,5vw,72px);">
+    <div style="max-width:1280px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(48px,6vw,96px);">
+
+      <!-- Offices -->
+      <div data-reveal>
+        <div style="display:flex;align-items:center;gap:14px;margin-bottom:30px;">
+          
+          <span style="font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#2E6FB8;font-weight:600;">Our Offices</span>
+        </div>
+
+        <div style="margin-bottom:30px;padding-bottom:30px;border-bottom:1px solid rgba(10,34,64,.12);">
+          <h3 style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:26px;margin:0 0 8px;color:#0A2240;">Headquarters</h3>
+          <p style="font-size:15px;line-height:1.7;color:#5A6678;margin:0;">Fifth Settlement, South 90th Street, Tower 32, in front of SODIC, New Cairo.</p>
+        </div>
+        <div style="margin-bottom:30px;padding-bottom:30px;border-bottom:1px solid rgba(10,34,64,.12);">
+          <h3 style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:22px;margin:0 0 8px;color:#0A2240;">Branch 01 — Sadat City</h3>
+          <p style="font-size:15px;line-height:1.7;color:#5A6678;margin:0;">Abu Bakr Al-Siddiq Street, Silo Plaza Mall, Administrative Building.</p>
+        </div>
+        <div style="margin-bottom:34px;padding-bottom:30px;border-bottom:1px solid rgba(10,34,64,.12);">
+          <h3 style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:22px;margin:0 0 8px;color:#0A2240;">Branch 02 — Sadat City</h3>
+          <p style="font-size:15px;line-height:1.7;color:#5A6678;margin:0;">Abu Bakr Al-Siddiq Street, Tower 430.</p>
+        </div>
+
+        <div style="display:flex;flex-wrap:wrap;gap:10px 28px;margin-bottom:28px;">
+          <a data-ul href="tel:+201005596724" style="text-decoration:none;color:#0A2240;font-size:16px;">010 0559 6724</a>
+          <a data-ul href="tel:+201002520225" style="text-decoration:none;color:#0A2240;font-size:16px;">010 0252 0225</a>
+          <a data-ul href="tel:+201212419319" style="text-decoration:none;color:#0A2240;font-size:16px;">0121 241 9319</a>
+        </div>
+        <span style="font-size:12px;letter-spacing:.08em;color:#8295AE;">CR 191579 · Tax 127173697</span>
+      </div>
+
+      <!-- Form / Thank you -->
+      <div data-reveal data-delay="120">
+        <sc-if value="{{ notSubmitted }}" hint-placeholder-val="{{ true }}">
+          <form onSubmit="{{ onSubmit }}" style="display:flex;flex-direction:column;gap:26px;">
+            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:26px;">
+              <label style="display:block;">
+                <span style="display:block;font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:#8295AE;margin-bottom:8px;">Name</span>
+                <input name="name" required type="text" placeholder="Your full name" style="width:100%;background:transparent;border:none;border-bottom:1px solid rgba(10,34,64,.22);padding:11px 0;font-size:16px;color:#0A2240;font-family:Inter,sans-serif;outline:none;transition:border-color .3s ease;" style-focus="border-bottom:1px solid #2E6FB8;" />
+              </label>
+              <label style="display:block;">
+                <span style="display:block;font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:#8295AE;margin-bottom:8px;">Company</span>
+                <input name="company" type="text" placeholder="Company name" style="width:100%;background:transparent;border:none;border-bottom:1px solid rgba(10,34,64,.22);padding:11px 0;font-size:16px;color:#0A2240;font-family:Inter,sans-serif;outline:none;transition:border-color .3s ease;" style-focus="border-bottom:1px solid #2E6FB8;" />
+              </label>
+            </div>
+            <label style="display:block;">
+              <span style="display:block;font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:#8295AE;margin-bottom:8px;">Email</span>
+              <input name="email" required type="email" placeholder="you@company.com" style="width:100%;background:transparent;border:none;border-bottom:1px solid rgba(10,34,64,.22);padding:11px 0;font-size:16px;color:#0A2240;font-family:Inter,sans-serif;outline:none;transition:border-color .3s ease;" style-focus="border-bottom:1px solid #2E6FB8;" />
+            </label>
+            <label style="display:block;">
+              <span style="display:block;font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:#8295AE;margin-bottom:8px;">Area of Interest</span>
+              <select name="interest" required style="width:100%;background:transparent;border:none;border-bottom:1px solid rgba(10,34,64,.22);padding:11px 0;font-size:16px;color:#0A2240;font-family:Inter,sans-serif;outline:none;transition:border-color .3s ease;" style-focus="border-bottom:1px solid #2E6FB8;">
+                <option value="">Select an area…</option>
+                <option>Real Estate</option>
+                <option>Manufacturing &amp; Supply</option>
+                <option>Retail</option>
+                <option>Consultancy</option>
+                <option>Other</option>
+              </select>
+            </label>
+            <label style="display:block;">
+              <span style="display:block;font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:#8295AE;margin-bottom:8px;">Message</span>
+              <textarea name="message" rows="4" placeholder="Tell us about your project or partnership idea…" style="width:100%;background:transparent;border:none;border-bottom:1px solid rgba(10,34,64,.22);padding:11px 0;font-size:16px;color:#0A2240;font-family:Inter,sans-serif;outline:none;resize:vertical;transition:border-color .3s ease;" style-focus="border-bottom:1px solid #2E6FB8;"></textarea>
+            </label>
+            <button type="submit" data-goldbtn style="align-self:flex-start;margin-top:6px;background:#0A2240;color:#F5F3EE;border:none;cursor:pointer;font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;padding:18px 38px;border-radius:1px;font-family:Inter,sans-serif;">Send Inquiry</button>
+          </form>
+        </sc-if>
+        <sc-if value="{{ submitted }}" hint-placeholder-val="{{ false }}">
+          <div style="border:1px solid rgba(46,111,184,.4);background:#fff;border-radius:2px;padding:clamp(40px,5vw,64px);box-shadow:0 20px 50px rgba(10,34,64,.07);">
+            <div style="width:54px;height:54px;border-radius:50%;background:#2E6FB8;display:flex;align-items:center;justify-content:center;margin-bottom:26px;">
+              <span style="color:#081A31;font-size:26px;line-height:1;">✓</span>
+            </div>
+            <h3 style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:clamp(30px,3.6vw,44px);line-height:1.1;margin:0 0 16px;color:#0A2240;">Thank you{{ nameSuffix }}, <em style="font-style:normal;color:#2E6FB8;">we'll be in touch.</em></h3>
+            <p style="font-size:16px;line-height:1.75;color:#5A6678;margin:0 0 30px;max-width:46ch;">Your inquiry has reached the Arab African Investments team. We typically respond within two business days.</p>
+            <button onClick="{{ reset }}" data-partner style="background:transparent;cursor:pointer;color:#0A2240;border:1px solid rgba(10,34,64,.3);font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;padding:15px 30px;border-radius:1px;font-family:Inter,sans-serif;">Send another</button>
+          </div>
+        </sc-if>
+      </div>
+    </div>
+  </section>
+
+  <dc-import name="SiteFooter" hint-size="100%,440px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { submitted: false, name: '' };
+  renderVals() {
+    return {
+      submitted: this.state.submitted,
+      notSubmitted: !this.state.submitted,
+      nameSuffix: this.state.name ? ' ' + this.state.name : '',
+      onSubmit: (e) => {
+        e.preventDefault();
+        const f = e.target;
+        const el = f.elements ? f.elements.namedItem('name') : null;
+        const name = (el && el.value ? el.value : '').trim();
+        this.setState({ submitted: true, name: name });
+        if (typeof window !== 'undefined') window.scrollTo({ top: window.scrollY, behavior: 'auto' });
+      },
+      reset: () => this.setState({ submitted: false, name: '' }),
+    };
+  }
+  componentDidMount() { if (window.AAI) window.AAI.initPage(); }
+}
+</script>
+</body>
+</html>

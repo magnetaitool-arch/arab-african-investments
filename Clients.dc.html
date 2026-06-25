@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="hover.css" />
+  <style>
+    *{box-sizing:border-box;}
+    html{scroll-behavior:smooth;}
+    body{margin:0;background:#0A2240;color:#F5F3EE;font-family:Inter,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden;}
+    ::selection{background:#2E6FB8;color:#FFFFFF;}
+  </style>
+  <script src="site.js"></script>
+</helmet>
+
+<div style="background:#0A2240;overflow:hidden;">
+  <dc-import name="SiteNav" active="clients" hint-size="100%,88px"></dc-import>
+
+  <section style="position:relative;min-height:72vh;display:flex;align-items:flex-end;padding:150px clamp(20px,5vw,72px) clamp(60px,8vw,100px);">
+    <div style="position:absolute;inset:0;overflow:hidden;z-index:0;">
+      <img data-parallax="0.13" src="assets/img/manufacturing-roots-food-factory.png" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.16);" />
+      <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,26,49,.72) 0%,rgba(10,34,64,.52) 45%,rgba(8,26,49,.96) 100%);"></div>
+    </div>
+    <div style="position:relative;z-index:2;max-width:1180px;margin:0 auto;width:100%;">
+      <div style="display:flex;align-items:center;gap:14px;margin-bottom:26px;" data-reveal="20">
+        
+        <span style="font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#2E6FB8;font-weight:500;">Clients &amp; Partners</span>
+      </div>
+      <h1 data-reveal-lines style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:clamp(40px,5vw,68px);line-height:1.05;letter-spacing:-0.02em;margin:0;color:#F5F3EE;">
+        <span style="display:block;overflow:hidden;padding-bottom:.04em;"><span data-line style="display:block;">Trusted by</span></span>
+        <span style="display:block;overflow:hidden;padding-bottom:.04em;"><span data-line style="display:block;"><em style="font-style:normal;color:#7FA6D6;">industry leaders.</em></span></span>
+      </h1>
+    </div>
+  </section>
+
+  <section style="background:#0A2240;padding:clamp(70px,10vw,130px) clamp(20px,5vw,72px) clamp(80px,11vw,150px);">
+    <div style="max-width:1280px;margin:0 auto;">
+      <p data-reveal style="text-align:center;font-family:'Plus Jakarta Sans',sans-serif;font-style:normal;font-size:clamp(20px,2.4vw,28px);color:#B7C2D2;max-width:48ch;margin:0 auto clamp(46px,6vw,72px);line-height:1.5;">A network of partners across steel, food, construction, and retail — built on delivery and trust.</p>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:clamp(14px,1.6vw,22px);">
+        <div data-reveal data-lift style="aspect-ratio:3/2;display:flex;align-items:center;justify-content:center;padding:clamp(22px,2.4vw,34px);background:#F7F9FC;border-radius:3px;box-shadow:0 16px 38px rgba(0,0,0,.24);"><img src="assets/logos/aman.png" alt="Aman" style="max-width:100%;max-height:100%;object-fit:contain;display:block;" /></div>
+        <div data-reveal data-delay="60" data-lift style="aspect-ratio:3/2;display:flex;align-items:center;justify-content:center;padding:clamp(22px,2.4vw,34px);background:#F7F9FC;border-radius:3px;box-shadow:0 16px 38px rgba(0,0,0,.24);"><img src="assets/logos/el-yousr.png" alt="El Yousr" style="max-width:100%;max-height:100%;object-fit:contain;display:block;" /></div>
+        <div data-reveal data-delay="120" data-lift style="aspect-ratio:3/2;display:flex;align-items:center;justify-content:center;padding:clamp(22px,2.4vw,34px);background:#F7F9FC;border-radius:3px;box-shadow:0 16px 38px rgba(0,0,0,.24);"><img src="assets/logos/modern-concrete.png" alt="Modern Concrete" style="max-width:100%;max-height:100%;object-fit:contain;display:block;" /></div>
+        <div data-reveal data-delay="180" data-lift style="aspect-ratio:3/2;display:flex;align-items:center;justify-content:center;padding:clamp(22px,2.4vw,34px);background:#F7F9FC;border-radius:3px;box-shadow:0 16px 38px rgba(0,0,0,.24);"><img src="assets/logos/savola.png" alt="Savola Foods Egypt" style="max-width:100%;max-height:100%;object-fit:contain;display:block;" /></div>
+        <div data-reveal data-lift style="aspect-ratio:3/2;display:flex;align-items:center;justify-content:center;padding:clamp(22px,2.4vw,34px);background:#F7F9FC;border-radius:3px;box-shadow:0 16px 38px rgba(0,0,0,.24);"><img src="assets/logos/beshay-steel.png" alt="Beshay Steel" style="max-width:100%;max-height:100%;object-fit:contain;display:block;" /></div>
+        <div data-reveal data-delay="60" data-lift style="aspect-ratio:3/2;display:flex;align-items:center;justify-content:center;padding:clamp(22px,2.4vw,34px);background:#F7F9FC;border-radius:3px;box-shadow:0 16px 38px rgba(0,0,0,.24);"><img src="assets/logos/oil-tec.png" alt="Oil Tec" style="max-width:100%;max-height:100%;object-fit:contain;display:block;" /></div>
+        <div data-reveal data-delay="120" data-lift style="aspect-ratio:3/2;display:flex;align-items:center;justify-content:center;padding:clamp(22px,2.4vw,34px);background:#F7F9FC;border-radius:3px;box-shadow:0 16px 38px rgba(0,0,0,.24);"><img src="assets/logos/business-loop.png" alt="Business Loop International" style="max-width:100%;max-height:100%;object-fit:contain;display:block;" /></div>
+        <div data-reveal data-delay="180" data-lift style="aspect-ratio:3/2;display:flex;align-items:center;justify-content:center;padding:clamp(22px,2.4vw,34px);background:#F7F9FC;border-radius:3px;box-shadow:0 16px 38px rgba(0,0,0,.24);"><img src="assets/logos/roots-egypt-foods.png" alt="Roots Egypt Foods" style="max-width:100%;max-height:100%;object-fit:contain;display:block;" /></div>
+        <div data-reveal data-lift style="aspect-ratio:3/2;display:flex;align-items:center;justify-content:center;padding:clamp(22px,2.4vw,34px);background:#F7F9FC;border-radius:3px;box-shadow:0 16px 38px rgba(0,0,0,.24);"><img src="assets/logos/ezz-steel.png" alt="Ezz Steel" style="max-width:100%;max-height:100%;object-fit:contain;display:block;" /></div>
+        <div data-reveal data-delay="60" data-lift style="aspect-ratio:3/2;display:flex;align-items:center;justify-content:center;padding:clamp(22px,2.4vw,34px);background:#F7F9FC;border-radius:3px;box-shadow:0 16px 38px rgba(0,0,0,.24);"><img src="assets/logos/al-safwa.png" alt="Al Safwa" style="max-width:100%;max-height:100%;object-fit:contain;display:block;" /></div>
+        <div data-reveal data-delay="120" data-lift style="aspect-ratio:3/2;display:flex;align-items:center;justify-content:center;padding:clamp(22px,2.4vw,34px);background:#F7F9FC;border-radius:3px;box-shadow:0 16px 38px rgba(0,0,0,.24);"><img src="assets/logos/al-khaleej.png" alt="Al Khaleej Engineering" style="max-width:100%;max-height:100%;object-fit:contain;display:block;" /></div>
+        <div data-reveal data-delay="180" data-lift style="aspect-ratio:3/2;display:flex;align-items:center;justify-content:center;padding:clamp(22px,2.4vw,34px);background:#F7F9FC;border-radius:3px;box-shadow:0 16px 38px rgba(0,0,0,.24);"><img src="assets/logos/mostaqbal-masr.png" alt="Mostaqbal Masr" style="max-width:100%;max-height:100%;object-fit:contain;display:block;" /></div>
+        <div data-reveal data-lift style="aspect-ratio:3/2;display:flex;align-items:center;justify-content:center;padding:clamp(22px,2.4vw,34px);background:#F7F9FC;border-radius:3px;box-shadow:0 16px 38px rgba(0,0,0,.24);"><img src="assets/logos/national-service.png" alt="National Service Projects" style="max-width:100%;max-height:100%;object-fit:contain;display:block;" /></div>
+        <div data-reveal data-delay="60" data-lift style="aspect-ratio:3/2;display:flex;align-items:center;justify-content:center;padding:clamp(22px,2.4vw,34px);background:#F7F9FC;border-radius:3px;box-shadow:0 16px 38px rgba(0,0,0,.24);"><img src="assets/logos/silo-foods.png" alt="Silo Foods" style="max-width:100%;max-height:100%;object-fit:contain;display:block;" /></div>
+        <div data-reveal data-delay="120" data-lift style="aspect-ratio:3/2;display:flex;align-items:center;justify-content:center;padding:clamp(22px,2.4vw,34px);background:#F7F9FC;border-radius:3px;box-shadow:0 16px 38px rgba(0,0,0,.24);"><img src="assets/logos/nahda.png" alt="Partner" style="max-width:100%;max-height:100%;object-fit:contain;display:block;" /></div>
+      </div>
+    </div>
+  </section>
+
+  <dc-import name="SiteFooter" hint-size="100%,440px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  componentDidMount() { if (window.AAI) window.AAI.initPage(); }
+}
+</script>
+</body>
+</html>

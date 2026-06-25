@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="hover.css" />
+  <style>
+    *{box-sizing:border-box;}
+    html{scroll-behavior:smooth;}
+    body{margin:0;background:#0A2240;color:#F5F3EE;font-family:Inter,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden;}
+    ::selection{background:#2E6FB8;color:#FFFFFF;}
+  </style>
+  <script src="site.js"></script>
+</helmet>
+
+<div style="background:#0A2240;overflow:hidden;">
+  <dc-import name="SiteNav" active="realestate" hint-size="100%,88px"></dc-import>
+
+  <section style="position:relative;min-height:80vh;display:flex;align-items:flex-end;padding:150px clamp(20px,5vw,72px) clamp(60px,8vw,100px);">
+    <div style="position:absolute;inset:0;overflow:hidden;z-index:0;">
+      <img data-parallax="0.13" src="assets/img/project-star-mall.png" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.16);" />
+      <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,26,49,.66) 0%,rgba(10,34,64,.46) 45%,rgba(8,26,49,.95) 100%);"></div>
+    </div>
+    <div style="position:relative;z-index:2;max-width:1180px;margin:0 auto;width:100%;">
+      <div style="display:flex;align-items:center;gap:14px;margin-bottom:26px;" data-reveal="20">
+        
+        <span style="font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#2E6FB8;font-weight:500;">Real Estate Development</span>
+      </div>
+      <h1 data-reveal-lines style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:clamp(40px,5vw,68px);line-height:1.05;letter-spacing:-0.02em;margin:0;color:#F5F3EE;">
+        <span style="display:block;overflow:hidden;padding-bottom:.04em;"><span data-line style="display:block;">We build</span></span>
+        <span style="display:block;overflow:hidden;padding-bottom:.04em;"><span data-line style="display:block;"><em style="font-style:normal;color:#7FA6D6;">destinations.</em></span></span>
+      </h1>
+    </div>
+  </section>
+
+  <section style="background:#0A2240;padding:clamp(80px,11vw,150px) clamp(20px,5vw,72px);">
+    <div style="max-width:1280px;margin:0 auto;display:flex;flex-direction:column;gap:clamp(70px,10vw,130px);">
+
+      <!-- Silo Plaza -->
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(34px,5vw,80px);align-items:center;">
+        <div data-reveal data-zoom style="border-radius:2px;aspect-ratio:4/3;box-shadow:0 30px 70px rgba(0,0,0,.42);"><img src="assets/img/project-silo-plaza-render.png" alt="Silo Plaza Mall" style="width:100%;height:100%;object-fit:cover;display:block;border-radius:2px;" /></div>
+        <div data-reveal data-delay="120">
+          <span style="font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#2E6FB8;">Sadat City</span>
+          <h2 style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:clamp(28px,3.4vw,42px);line-height:1.12;letter-spacing:-0.02em;margin:16px 0 24px;color:#F5F3EE;">Silo Plaza Mall</h2>
+          <div style="display:flex;gap:clamp(28px,4vw,56px);margin-bottom:26px;flex-wrap:wrap;">
+            <div><div style="font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(34px,4vw,48px);color:#2E6FB8;line-height:1;">14,000<span style="font-size:.42em;letter-spacing:.05em;"> m²</span></div><div style="font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:#8295AE;margin-top:8px;">Built Area</div></div>
+            <div><div style="font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(34px,4vw,48px);color:#2E6FB8;line-height:1;">Prime</div><div style="font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:#8295AE;margin-top:8px;">Investment Zone</div></div>
+          </div>
+          <p style="font-size:16px;line-height:1.8;color:#B7C2D2;margin:0;max-width:46ch;font-weight:300;">A major commercial development in a prime investment area, designed for modern retail, services, and a vibrant community experience.</p>
+        </div>
+      </div>
+
+      <!-- Star Mall -->
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(34px,5vw,80px);align-items:center;">
+        <div data-reveal data-delay="120" style="order:2;">
+          <span style="font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#2E6FB8;">Commercial Complex</span>
+          <h2 style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:clamp(28px,3.4vw,42px);line-height:1.12;letter-spacing:-0.02em;margin:16px 0 24px;color:#F5F3EE;">Star Mall</h2>
+          <div style="display:flex;gap:clamp(28px,4vw,56px);margin-bottom:26px;flex-wrap:wrap;">
+            <div><div style="font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(34px,4vw,48px);color:#2E6FB8;line-height:1;">7,000<span style="font-size:.42em;letter-spacing:.05em;"> m²</span></div><div style="font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:#8295AE;margin-top:8px;">Total Area</div></div>
+            <div><div style="font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(34px,4vw,48px);color:#2E6FB8;line-height:1;">Retail</div><div style="font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:#8295AE;margin-top:8px;">&amp; Dining</div></div>
+          </div>
+          <p style="font-size:16px;line-height:1.8;color:#B7C2D2;margin:0;max-width:46ch;font-weight:300;">A modern commercial complex blending retail, services, and dining into one vibrant destination.</p>
+        </div>
+        <div data-reveal data-zoom style="border-radius:2px;aspect-ratio:4/3;box-shadow:0 30px 70px rgba(0,0,0,.42);order:1;"><img src="assets/img/project-star-mall.png" alt="Star Mall" style="width:100%;height:100%;object-fit:cover;display:block;border-radius:2px;" /></div>
+      </div>
+
+      <!-- Silo Square -->
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(34px,5vw,80px);align-items:center;">
+        <div data-reveal data-zoom style="border-radius:2px;aspect-ratio:4/3;box-shadow:0 30px 70px rgba(0,0,0,.42);"><img src="assets/img/project-silo-square-photo.png" alt="Silo Square Mall" style="width:100%;height:100%;object-fit:cover;display:block;border-radius:2px;" /></div>
+        <div data-reveal data-delay="120">
+          <span style="font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#2E6FB8;">Sadat City</span>
+          <h2 style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:clamp(28px,3.4vw,42px);line-height:1.12;letter-spacing:-0.02em;margin:16px 0 24px;color:#F5F3EE;">Silo Square Mall</h2>
+          <div style="display:flex;gap:clamp(28px,4vw,56px);margin-bottom:26px;flex-wrap:wrap;">
+            <div><div style="font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(34px,4vw,48px);color:#2E6FB8;line-height:1;">4,000<span style="font-size:.42em;letter-spacing:.05em;"> m²</span></div><div style="font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:#8295AE;margin-top:8px;">Built Area</div></div>
+            <div><div style="font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(34px,4vw,48px);color:#2E6FB8;line-height:1;">National</div><div style="font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:#8295AE;margin-top:8px;">Service Project</div></div>
+          </div>
+          <p style="font-size:16px;line-height:1.8;color:#B7C2D2;margin:0;max-width:46ch;font-weight:300;">One of the most prominent National Service developments, in a leading investment district.</p>
+        </div>
+      </div>
+
+      <!-- Silo Foods Towers -->
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(34px,5vw,80px);align-items:center;">
+        <div data-reveal data-delay="120" style="order:2;">
+          <span style="font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#2E6FB8;">Sadat City</span>
+          <h2 style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:clamp(28px,3.4vw,42px);line-height:1.12;letter-spacing:-0.02em;margin:16px 0 24px;color:#F5F3EE;">Silo Foods Towers</h2>
+          <div style="display:flex;gap:clamp(28px,4vw,56px);margin-bottom:26px;flex-wrap:wrap;">
+            <div><div style="font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(30px,3.4vw,44px);color:#2E6FB8;line-height:1.05;">Residential<br/>&amp; Industrial</div><div style="font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:#8295AE;margin-top:8px;">Mixed Use</div></div>
+            <div><div style="font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(30px,3.4vw,44px);color:#2E6FB8;line-height:1.05;">Shaheen<br/>Contracting</div><div style="font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:#8295AE;margin-top:8px;">In Partnership</div></div>
+          </div>
+          <p style="font-size:16px;line-height:1.8;color:#B7C2D2;margin:0;max-width:46ch;font-weight:300;">Residential and industrial buildings for the food industry, executed in partnership with Shaheen Contracting.</p>
+        </div>
+        <div data-reveal data-zoom style="border-radius:2px;aspect-ratio:4/3;box-shadow:0 30px 70px rgba(0,0,0,.42);order:1;"><img src="assets/img/project-silo-foods-towers.png" alt="Silo Foods Towers" style="width:100%;height:100%;object-fit:cover;display:block;border-radius:2px;" /></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES STRIP (paper) -->
+  <section style="background:#F7F9FC;color:#0A2240;padding:clamp(80px,11vw,150px) clamp(20px,5vw,72px);">
+    <div style="max-width:1280px;margin:0 auto;">
+      <div data-reveal style="margin-bottom:clamp(40px,5vw,64px);">
+        <div style="display:flex;align-items:center;gap:14px;margin-bottom:24px;">
+          
+          <span style="font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#2E6FB8;font-weight:600;">Finishing &amp; Delivery</span>
+        </div>
+        <h2 style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:clamp(32px,5vw,62px);line-height:1.06;margin:0;color:#0A2240;max-width:18ch;">Built and finished to <em style="font-style:normal;color:#2E6FB8;">the last detail.</em></h2>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:clamp(20px,2.4vw,32px);">
+        <div data-reveal data-lift style="background:#fff;border:1px solid rgba(10,34,64,.1);padding:clamp(34px,3vw,46px);border-radius:2px;box-shadow:0 14px 40px rgba(10,34,64,.05);">
+          <div style="font-family:'Plus Jakarta Sans',sans-serif;font-size:46px;color:#2E6FB8;line-height:1;">01</div>
+          <h3 style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:25px;margin:18px 0 12px;color:#0A2240;">Interior Finishing</h3>
+          <p style="font-size:15px;line-height:1.7;color:#5A6678;margin:0;">Complete fit-out and interior delivery to a consistent quality standard.</p>
+        </div>
+        <div data-reveal data-delay="110" data-lift style="background:#fff;border:1px solid rgba(10,34,64,.1);padding:clamp(34px,3vw,46px);border-radius:2px;box-shadow:0 14px 40px rgba(10,34,64,.05);">
+          <div style="font-family:'Plus Jakarta Sans',sans-serif;font-size:46px;color:#2E6FB8;line-height:1;">02</div>
+          <h3 style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:25px;margin:18px 0 12px;color:#0A2240;">Exterior Finishes</h3>
+          <p style="font-size:15px;line-height:1.7;color:#5A6678;margin:0;">Tempered glass, cladding, and stone facades engineered for durability.</p>
+        </div>
+        <div data-reveal data-delay="220" data-lift style="background:#fff;border:1px solid rgba(10,34,64,.1);padding:clamp(34px,3vw,46px);border-radius:2px;box-shadow:0 14px 40px rgba(10,34,64,.05);">
+          <div style="font-family:'Plus Jakarta Sans',sans-serif;font-size:46px;color:#2E6FB8;line-height:1;">03</div>
+          <h3 style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:25px;margin:18px 0 12px;color:#0A2240;">Green Spaces &amp; Landscape</h3>
+          <p style="font-size:15px;line-height:1.7;color:#5A6678;margin:0;">Landscaped plazas and green areas that complete every destination.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <dc-import name="SiteFooter" hint-size="100%,440px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  componentDidMount() { if (window.AAI) window.AAI.initPage(); }
+}
+</script>
+</body>
+</html>

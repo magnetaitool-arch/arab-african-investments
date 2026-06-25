@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="hover.css" />
+  <style>
+    *{box-sizing:border-box;}
+    html{scroll-behavior:smooth;}
+    body{margin:0;background:#0A2240;color:#F5F3EE;font-family:Inter,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden;}
+    ::selection{background:#2E6FB8;color:#FFFFFF;}
+    @keyframes aaiCue{0%,100%{transform:translateY(0);opacity:.4;}50%{transform:translateY(9px);opacity:1;}}
+    @keyframes aaiKenBurns{0%{transform:scale(1.06) translate(0,0);}100%{transform:scale(1.18) translate(-1.5%,-2%);}}
+    @keyframes aaiSheen{0%{transform:translateX(-120%);}100%{transform:translateX(120%);}}
+    @media (max-width:760px){
+      [data-hero-globe]{right:50% !important;transform:translate(50%,-50%) !important;width:min(560px,116vw) !important;opacity:.7 !important;top:42% !important;}
+      [data-hero-video]{opacity:.62 !important;}
+    }
+    @media (prefers-reduced-motion: reduce){
+      [data-hero-video]{animation:none !important;}
+      *{scroll-behavior:auto !important;}
+    }
+  </style>
+  <script src="site.js"></script>
+  <script src="three.min.js"></script>
+</helmet>
+
+<div style="background:#0A2240;overflow:hidden;">
+  <dc-import name="SiteNav" active="home" hint-size="100%,88px"></dc-import>
+
+  <!-- HERO -->
+  <section style="position:relative;min-height:100vh;display:flex;align-items:center;padding:120px clamp(20px,5vw,72px) 90px;background:radial-gradient(120% 120% at 80% 32%,#10305c 0%,#0A2240 44%,#081A31 100%);overflow:hidden;">
+    <video data-hero-video autoplay muted loop playsinline poster="assets/img/hero-globe.png" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;opacity:.55;animation:aaiKenBurns 26s ease-in-out infinite alternate;">
+      <source src="assets/hero-bg.mp4" type="video/mp4" />
+    </video>
+    <div style="position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(8,26,49,.62) 0%,rgba(8,26,49,.35) 40%,rgba(8,26,49,.86) 100%);"></div>
+    <canvas data-hero-globe ref="{{ globeRef }}" aria-hidden="true" style="position:absolute;top:50%;right:-6%;transform:translateY(-50%);width:min(840px,74vw);height:min(840px,74vw);z-index:2;mix-blend-mode:screen;opacity:.96;"></canvas>
+    <div style="position:absolute;inset:0;z-index:3;pointer-events:none;background:linear-gradient(95deg,#081A31 2%,rgba(8,26,49,.66) 40%,rgba(8,26,49,0) 72%);"></div>
+    <div style="position:relative;z-index:4;max-width:1180px;margin:0 auto;width:100%;">
+      <div style="display:flex;align-items:center;gap:14px;margin-bottom:30px;" data-reveal="20">
+        
+        <span style="font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#2E6FB8;font-weight:500;">Investment Group · Egypt</span>
+      </div>
+      <h1 data-reveal-lines style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:clamp(40px,5vw,68px);line-height:1.05;letter-spacing:-0.02em;margin:0;color:#F5F3EE;">
+        <span style="display:block;overflow:hidden;padding-bottom:.04em;"><span data-line style="display:block;">Partners in Growth,</span></span>
+        <span style="display:block;overflow:hidden;padding-bottom:.04em;"><span data-line style="display:block;"><em style="font-style:normal;color:#7FA6D6;">Leaders in Opportunities.</em></span></span>
+      </h1>
+      <p data-reveal data-delay="120" style="max-width:54ch;margin:34px 0 0;font-size:17px;line-height:1.7;color:#D5DCE6;font-weight:300;">Arab African Investments develops and operates across real estate, manufacturing, trade, and retail — turning ambitious projects into lasting value.</p>
+      <div data-reveal data-delay="220" style="display:flex;flex-wrap:wrap;gap:18px;margin-top:42px;">
+        <a data-goldbtn data-aai-link href="Group.dc.html" style="text-decoration:none;background:#2E6FB8;color:#FFFFFF;font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;padding:17px 32px;border-radius:1px;">Explore the Group</a>
+        <a data-partner data-aai-link href="Contact.dc.html" style="text-decoration:none;color:#F5F3EE;border:1px solid rgba(245,243,238,.4);font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;padding:17px 32px;border-radius:1px;">Partner With Us</a>
+      </div>
+    </div>
+    <div style="position:absolute;bottom:34px;left:50%;transform:translateX(-50%);z-index:4;display:flex;flex-direction:column;align-items:center;gap:10px;">
+      <span style="font-size:9px;letter-spacing:.34em;text-transform:uppercase;color:#8295AE;">Scroll</span>
+      <span style="width:1px;height:42px;background:linear-gradient(#2E6FB8,transparent);animation:aaiCue 2.2s ease-in-out infinite;"></span>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section style="background:#081A31;padding:clamp(80px,9vw,120px) clamp(20px,5vw,72px);border-top:1px solid rgba(46,111,184,.12);border-bottom:1px solid rgba(46,111,184,.12);">
+    <div style="max-width:1140px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:48px 28px;">
+      <div data-reveal style="text-align:center;">
+        <div style="font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(44px,5vw,64px);line-height:1;color:#2E6FB8;font-weight:800;letter-spacing:-.02em;white-space:nowrap;"><span data-count="8">0</span><span style="font-size:.5em;font-weight:700;color:#7FA6D6;">+</span></div>
+        <div style="font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#8295AE;margin-top:18px;">Projects Delivered</div>
+      </div>
+      <div data-reveal data-delay="90" style="text-align:center;">
+        <div style="font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(44px,5vw,64px);line-height:1;color:#2E6FB8;font-weight:800;letter-spacing:-.02em;white-space:nowrap;"><span data-count="10">0</span><span style="font-size:.5em;font-weight:700;color:#7FA6D6;">B+</span></div>
+        <div style="font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#8295AE;margin-top:18px;">EGP · In Investments</div>
+      </div>
+      <div data-reveal data-delay="180" style="text-align:center;">
+        <div style="font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(44px,5vw,64px);line-height:1;color:#2E6FB8;font-weight:800;letter-spacing:-.02em;white-space:nowrap;"><span data-count="5">0</span></div>
+        <div style="font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#8295AE;margin-top:18px;">Group Divisions</div>
+      </div>
+      <div data-reveal data-delay="270" style="text-align:center;">
+        <div style="font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(44px,5vw,64px);line-height:1;color:#2E6FB8;font-weight:800;letter-spacing:-.02em;white-space:nowrap;"><span data-count="14">0</span><span style="font-size:.5em;font-weight:700;color:#7FA6D6;">+</span></div>
+        <div style="font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#8295AE;margin-top:18px;">Clients &amp; Partners</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTRO (paper) -->
+  <section style="background:#F7F9FC;color:#0A2240;padding:clamp(90px,13vw,160px) clamp(20px,5vw,72px);">
+    <div style="max-width:980px;margin:0 auto;text-align:center;display:flex;flex-direction:column;align-items:center;">
+      <div style="display:flex;align-items:center;gap:14px;margin-bottom:30px;" data-reveal="20">
+        
+        <span style="font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#2E6FB8;font-weight:600;">Who We Are</span>
+        
+      </div>
+      <h2 data-reveal-lines style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:clamp(28px,3.4vw,42px);line-height:1.12;letter-spacing:-0.02em;margin:0;color:#0A2240;">
+        <span style="display:block;overflow:hidden;padding-bottom:.04em;"><span data-line style="display:block;">More than a supplier —</span></span>
+        <span style="display:block;overflow:hidden;padding-bottom:.04em;"><span data-line style="display:block;"><em style="font-style:normal;color:#2E6FB8;">a strategic partner.</em></span></span>
+      </h2>
+      <p data-reveal data-delay="120" style="max-width:62ch;margin:30px 0 0;font-size:17px;line-height:1.7;color:#445268;">We connect project needs with leading local and international products, going beyond delivery to ensure efficiency, quality, and long-term value.</p>
+    </div>
+  </section>
+
+  <!-- DIVISION TEASERS (editorial masonry) -->
+  <section style="background:#F7F9FC;color:#0A2240;padding:clamp(80px,11vw,150px) clamp(20px,5vw,72px);">
+    <div style="max-width:1180px;margin:0 auto;">
+      <div data-reveal style="margin-bottom:clamp(46px,6vw,86px);max-width:700px;">
+        <div style="display:flex;align-items:center;gap:14px;margin-bottom:24px;">
+          
+          <span style="font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#2E6FB8;font-weight:600;">Our Divisions</span>
+        </div>
+        <h2 style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:clamp(28px,3.4vw,42px);line-height:1.12;letter-spacing:-0.02em;margin:0;color:#0A2240;">Four ways we <em style="font-style:normal;color:#2E6FB8;">create value.</em></h2>
+      </div>
+
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:clamp(30px,4vw,68px);align-items:start;">
+        <!-- column 1 -->
+        <div style="display:flex;flex-direction:column;gap:clamp(44px,5vw,84px);">
+          <a data-aai-link data-zoom href="RealEstate.dc.html" data-reveal style="text-decoration:none;display:block;">
+            <div data-reveal-clip style="overflow:hidden;border-radius:2px;aspect-ratio:4/5;box-shadow:0 22px 54px rgba(10,34,64,.12);"><img src="assets/img/project-silo-plaza-render.png" alt="Silo Plaza Mall render" style="width:100%;height:100%;object-fit:cover;display:block;" /></div>
+            <div style="margin-top:24px;">
+              <span style="font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#2E6FB8;font-weight:600;">Real Estate</span>
+              <h3 style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:clamp(27px,2.9vw,40px);line-height:1.04;margin:12px 0 0;color:#0A2240;">We build <em style="font-style:normal;color:#2E6FB8;">destinations.</em></h3>
+              <p style="font-size:15px;line-height:1.7;color:#5A6678;margin:13px 0 16px;max-width:42ch;">Malls, towers, and commercial landmarks developed, constructed, and operated across Egypt.</p>
+              <span data-ul style="font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#2E6FB8;font-weight:600;">Read More</span>
+            </div>
+          </a>
+          <a data-aai-link data-zoom href="Group.dc.html" data-reveal data-delay="120" style="text-decoration:none;display:block;">
+            <div data-reveal-clip style="overflow:hidden;border-radius:2px;aspect-ratio:3/2;box-shadow:0 22px 54px rgba(10,34,64,.12);"><img src="assets/img/manafez-aman.png" alt="Manafez retail outlets" style="width:100%;height:100%;object-fit:cover;display:block;" /></div>
+            <div style="margin-top:24px;">
+              <span style="font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#2E6FB8;font-weight:600;">Manafez · Retail</span>
+              <h3 style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:clamp(27px,2.9vw,40px);line-height:1.04;margin:12px 0 0;color:#0A2240;">We reach <em style="font-style:normal;color:#2E6FB8;">communities.</em></h3>
+              <p style="font-size:15px;line-height:1.7;color:#5A6678;margin:13px 0 16px;max-width:42ch;">Establishing and operating outlets that bring essential goods closer to people.</p>
+              <span data-ul style="font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#2E6FB8;font-weight:600;">Read More</span>
+            </div>
+          </a>
+        </div>
+        <!-- column 2 (staggered) -->
+        <div style="display:flex;flex-direction:column;gap:clamp(44px,5vw,84px);margin-top:clamp(0px,7vw,96px);">
+          <a data-aai-link data-zoom href="Manufacturing.dc.html" data-reveal data-delay="80" style="text-decoration:none;display:block;">
+            <div data-reveal-clip style="overflow:hidden;border-radius:2px;aspect-ratio:4/3;box-shadow:0 22px 54px rgba(10,34,64,.12);"><img src="assets/img/manufacturing-grain-ship.png" alt="Grain handling" style="width:100%;height:100%;object-fit:cover;display:block;" /></div>
+            <div style="margin-top:24px;">
+              <span style="font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#2E6FB8;font-weight:600;">Manufacturing &amp; Trade</span>
+              <h3 style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:clamp(27px,2.9vw,40px);line-height:1.04;margin:12px 0 0;color:#0A2240;">We supply <em style="font-style:normal;color:#2E6FB8;">at scale.</em></h3>
+              <p style="font-size:15px;line-height:1.7;color:#5A6678;margin:13px 0 16px;max-width:42ch;">Construction materials, oils, grains, and a food factory built to international standards.</p>
+              <span data-ul style="font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#2E6FB8;font-weight:600;">Read More</span>
+            </div>
+          </a>
+          <a data-aai-link data-zoom href="Group.dc.html" data-reveal data-delay="200" style="text-decoration:none;display:block;">
+            <div data-reveal-clip style="overflow:hidden;border-radius:2px;aspect-ratio:4/3;box-shadow:0 22px 54px rgba(10,34,64,.12);"><img src="assets/img/service-exterior-glass.png" alt="Consultancy" style="width:100%;height:100%;object-fit:cover;display:block;" /></div>
+            <div style="margin-top:24px;">
+              <span style="font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#2E6FB8;font-weight:600;">InCommercial</span>
+              <h3 style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:clamp(27px,2.9vw,40px);line-height:1.04;margin:12px 0 0;color:#0A2240;">We advise <em style="font-style:normal;color:#2E6FB8;">with insight.</em></h3>
+              <p style="font-size:15px;line-height:1.7;color:#5A6678;margin:13px 0 16px;max-width:42ch;">Feasibility, pricing, investment planning, and market analysis that de-risk every move.</p>
+              <span data-ul style="font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#2E6FB8;font-weight:600;">Read More</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLOSING BAND -->
+  <section style="position:relative;padding:clamp(110px,16vw,200px) clamp(20px,5vw,72px);text-align:center;overflow:hidden;">
+    <div style="position:absolute;inset:0;overflow:hidden;z-index:0;">
+      <img data-parallax="0.12" src="assets/img/project-silo-square-night.png" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.16);" />
+      <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,26,49,.86),rgba(8,26,49,.9));"></div>
+    </div>
+    <div style="position:relative;z-index:2;max-width:900px;margin:0 auto;">
+      <h2 data-reveal-lines style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:clamp(30px,3.8vw,48px);line-height:1.1;letter-spacing:-0.02em;margin:0;color:#F5F3EE;">
+        <span style="display:block;overflow:hidden;padding-bottom:.04em;"><span data-line style="display:block;">Your journey starts</span></span>
+        <span style="display:block;overflow:hidden;padding-bottom:.04em;"><span data-line style="display:block;"><em style="font-style:normal;color:#7FA6D6;">with us, now.</em></span></span>
+      </h2>
+      <div data-reveal data-delay="160" style="margin-top:40px;">
+        <a data-goldbtn data-aai-link href="Contact.dc.html" style="text-decoration:none;display:inline-block;background:#2E6FB8;color:#FFFFFF;font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;padding:18px 38px;border-radius:1px;">Partner With Us</a>
+      </div>
+    </div>
+  </section>
+
+  <dc-import name="SiteFooter" hint-size="100%,440px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  renderVals() {
+    return { globeRef: (el) => { this.globeCanvas = el; } };
+  }
+  componentDidMount() {
+    if (window.AAI) window.AAI.initPage();
+    this.waitForThree();
+  }
+  componentWillUnmount() {
+    this._globeStop = true;
+    if (this._globeRaf) cancelAnimationFrame(this._globeRaf);
+  }
+  waitForThree() {
+    let tries = 0;
+    const tick = () => {
+      if (this._globeStop) return;
+      if (window.THREE && this.globeCanvas) { this.initGlobe(); return; }
+      if (tries++ > 120) return;
+      setTimeout(tick, 80);
+    };
+    tick();
+  }
+  initGlobe() {
+    const THREE = window.THREE;
+    const canvas = this.globeCanvas;
+    if (!THREE || !canvas || canvas._aaiGlobe) return;
+    canvas._aaiGlobe = true;
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true });
+    renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+    const scene = new THREE.Scene();
+    const camera = new THREE.PerspectiveCamera(38, 1, 0.1, 100);
+    camera.position.z = 3.15;
+    const globe = new THREE.Group(); scene.add(globe);
+    const R = 1;
+
+    // soft round dot sprite (warm gold core)
+    const c = document.createElement('canvas'); c.width = c.height = 64;
+    const cx = c.getContext('2d');
+    const g = cx.createRadialGradient(32, 32, 0, 32, 32, 32);
+    g.addColorStop(0, '#fff'); g.addColorStop(0.35, '#cfe0f4'); g.addColorStop(1, 'rgba(127,166,214,0)');
+    cx.fillStyle = g; cx.beginPath(); cx.arc(32, 32, 32, 0, 7); cx.fill();
+    const dotTex = new THREE.CanvasTexture(c);
+
+    // fibonacci sphere of dots
+    const N = 1400, pos = [];
+    const off = 2 / N, inc = Math.PI * (3 - Math.sqrt(5));
+    for (let i = 0; i < N; i++) {
+      const y = i * off - 1 + off / 2; const r = Math.sqrt(1 - y * y); const phi = i * inc;
+      pos.push(Math.cos(phi) * r * R, y * R, Math.sin(phi) * r * R);
+    }
+    const dg = new THREE.BufferGeometry();
+    dg.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
+    const dots = new THREE.Points(dg, new THREE.PointsMaterial({ size: 0.032, map: dotTex, transparent: true, color: 0x2E6FB8, depthWrite: false, blending: THREE.AdditiveBlending, opacity: 0.92 }));
+    globe.add(dots);
+
+    // inner navy sphere for depth
+    globe.add(new THREE.Mesh(new THREE.SphereGeometry(R * 0.985, 48, 48), new THREE.MeshBasicMaterial({ color: 0x0A2240, transparent: true, opacity: 0.94 })));
+    // subtle gold wire
+    globe.add(new THREE.Mesh(new THREE.SphereGeometry(R * 1.001, 28, 28), new THREE.MeshBasicMaterial({ color: 0x2E6FB8, wireframe: true, transparent: true, opacity: 0.08 })));
+
+    const ll = (lat, lon, rad = R * 1.02) => {
+      const p = (90 - lat) * Math.PI / 180, t = (lon + 180) * Math.PI / 180;
+      return new THREE.Vector3(-rad * Math.sin(p) * Math.cos(t), rad * Math.cos(p), rad * Math.sin(p) * Math.sin(t));
+    };
+    const hubs = [[30.0, 31.2], [6.5, 3.4], [-1.3, 36.8], [33.9, -6.8], [24.7, 46.7], [15.6, 32.5], [-26.2, 28.0], [36.8, 10.2]];
+    const hg = new THREE.BufferGeometry(); const hp = [];
+    hubs.forEach(h => { const v = ll(h[0], h[1]); hp.push(v.x, v.y, v.z); });
+    hg.setAttribute('position', new THREE.Float32BufferAttribute(hp, 3));
+    globe.add(new THREE.Points(hg, new THREE.PointsMaterial({ size: 0.12, map: dotTex, transparent: true, color: 0xF5F3EE, depthWrite: false, blending: THREE.AdditiveBlending })));
+
+    // arcs from Cairo + travelling pulses
+    const cairo = ll(30, 31.2); const pulses = [];
+    hubs.slice(1).forEach(h => {
+      const end = ll(h[0], h[1]);
+      const mid = cairo.clone().add(end).multiplyScalar(0.5).setLength(R * 1.42);
+      const curve = new THREE.QuadraticBezierCurve3(cairo, mid, end);
+      const pts = curve.getPoints(50);
+      const ln = new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts), new THREE.LineBasicMaterial({ color: 0x2E6FB8, transparent: true, opacity: 0.34 }));
+      globe.add(ln);
+      const pulse = new THREE.Points(new THREE.BufferGeometry().setFromPoints([pts[0]]), new THREE.PointsMaterial({ size: 0.16, map: dotTex, transparent: true, color: 0x7FA6D6, depthWrite: false, blending: THREE.AdditiveBlending }));
+      globe.add(pulse); pulses.push({ curve, pulse, t: Math.random() });
+    });
+
+    globe.rotation.x = 0.34;
+    let tx = 0.34, ty = 0, curx = 0.34, cury = 0, drag = false, px = 0, py = 0;
+    canvas.style.cursor = 'grab';
+    canvas.addEventListener('pointerdown', e => { drag = true; px = e.clientX; py = e.clientY; canvas.style.cursor = 'grabbing'; canvas.setPointerCapture(e.pointerId); });
+    canvas.addEventListener('pointerup', () => { drag = false; canvas.style.cursor = 'grab'; });
+    canvas.addEventListener('pointermove', e => {
+      if (drag) { ty += (e.clientX - px) * 0.006; tx += (e.clientY - py) * 0.006; tx = Math.max(-0.7, Math.min(0.9, tx)); px = e.clientX; py = e.clientY; }
+    });
+    const tilt = { x: 0, y: 0 };
+    this._globeTilt = e => { if (drag) return; tilt.x = (e.clientY / innerHeight - 0.5) * 0.12; tilt.y = (e.clientX / innerWidth - 0.5) * 0.18; };
+    addEventListener('pointermove', this._globeTilt, { passive: true });
+
+    const resize = () => { const s = canvas.clientWidth || canvas.offsetWidth || 600; renderer.setSize(s, s, false); camera.aspect = 1; camera.updateProjectionMatrix(); };
+    this._globeRO = new ResizeObserver(resize); this._globeRO.observe(canvas); resize();
+
+    const loop = () => {
+      if (this._globeStop) return;
+      if (!reduce && !drag) ty += 0.0016;
+      curx += (tx + tilt.x - curx) * 0.06;
+      cury += (ty + tilt.y - cury) * 0.06;
+      globe.rotation.x = curx; globe.rotation.y = cury;
+      pulses.forEach(p => { p.t = (p.t + 0.004) % 1; const v = p.curve.getPoint(p.t); p.pulse.geometry.setFromPoints([v]); });
+      renderer.render(scene, camera);
+      this._globeRaf = requestAnimationFrame(loop);
+    };
+    loop();
+  }
+}
+</script>
+</body>
+</html>
